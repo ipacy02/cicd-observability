@@ -9,7 +9,7 @@ on:
     branches: [main]
 
 jobs:
-  lint:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,9 +22,9 @@ jobs:
       - run: npm ci
       - run: npm run lint
 
-  test:
+  lint:
     runs-on: ubuntu-latest
-    needs: lint
+    needs: test
     steps:
       - uses: actions/checkout@v4
 
@@ -38,7 +38,7 @@ jobs:
 
   # Build job depends on successful tests
   build:
-    needs: test
+    needs: lint
     runs-on: ubuntu-latest
 
     steps:
