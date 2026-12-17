@@ -12,7 +12,7 @@ export const quotes = [
   { id: 2, text: "A green build is a promise, not a guarantee." },
   { id: 3, text: "If it hurts, do it more often until it does not." },
   { id: 4, text: "You cannot fix what you cannot see." },
-  { id: 5, text: "Secrets belong in a vault, never in a commit." },
+  { id: 5, text: "Secrets belong in a vault, never in a commit." 
 ];
 
 export function createApp({ sleep = defaultSleep }: AppOptions = {}) {
